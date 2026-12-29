@@ -72,14 +72,19 @@ RubricLock offers the Veyra AI‑text detection service, a proprietary model (ve
 
 Everything profiled for RubricLock - Veyra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rubriclock-com/](https://apis.io/providers/rubriclock-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
 - [Veyra AI-text detection API](https://apis.io/apis/rubriclock-com/veyra-ai-text-detection-api/) — Detect AI‑generated text using the Veyra model (v3.2).
-- [RubricLock - Veyra API](https://apis.io/apis/rubriclock-com/rubriclock-com-api/) — RubricLock - Veyra API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-21); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RubricLock - Veyra Agentic Access](https://apis.io/agentic-access/rubriclock-com/rubriclock-com-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -133,25 +138,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.5** — developing · rubric 0.42.1 · scored 2026-12-21
+**Kin Score 39.5** — developing · rubric 0.30.0 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 53.0 |
+| Contract quality | 7.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 17.1 |
-| Developer ergonomics | 53.5 |
+| Developer ergonomics | 54.8 |
 | Access clarity | 40.9 |
 
-**Agent readiness 20.6** — agent-aware
+**Agent readiness 11.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | — |
+| Spec Presence | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -174,14 +179,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
-| Oss License Coverage | na |
-| Usage API | na |
-| MCP Registry Listing | na |
-| Model Metadata | na |
 
-**Regulatory alignment 18.7** — Education & Research
+**Regulatory alignment 18.6** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rubriclock-com/](https://apis.io/providers/rubriclock-com/).
 
